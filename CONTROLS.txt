@@ -1,0 +1,52 @@
+PS5 DESKTOP 0.4.2 - CONTROLS
+
+F10       Menu mode
+F8        Game mode
+F1        Game: show / hide help. Menu: expand / collapse controls
+Esc       Release mouse and keyboard capture
+F9        PS button
+F11       Full screen
+Ctrl+O    Application menu
+
+MENU MODE
+Point at a visible game tile on the PS5 home row and click once.
+Mouse                    Move the visible pointer
+Left-click               Select the home tile under the pointer
+WASD / arrows            Move selection manually
+Wheel up / down          Left / right
+Shift + wheel up / down  Up / down
+Enter / Space            Select highlighted item (Cross)
+Right-click / Backspace / C Back (Circle)
+Tab                      Options
+
+The app recognizes the clicked tile, moves the console selection toward it,
+and checks the selected artwork before sending Cross. Allow a moment.
+Right-click or Esc cancels a pending selection; another left-click also cancels.
+Direct clicking is a preview for the standard PS5 home row. In other menus,
+use arrows + Enter. If a tile cannot be recognized, no confirmation is sent.
+Fit and Stretch video modes are supported; Zoom is not supported for clicks.
+
+GAME MODE
+Entering Game mode hides the pointer and legend. Press F1 for help only when needed.
+WASD                Left stick (usually movement)
+Mouse               Right stick (usually camera / aim)
+Left-click          R2
+Right-click         L2
+Space               Cross
+C                   Circle
+R                   Square
+E                   Triangle
+Q / F               L1 / R1
+Shift               L3
+V / middle click    R3
+Arrows              D-pad
+Enter               Options
+Tab                 Touchpad click
+F6 / F7             Slower / faster aim
+
+Each game decides what controller buttons do. Mouse aim emulates a right stick.
+For a game's 'Press Options to continue' screen: press F8, then Enter.
+In Menu mode the Options button is Tab instead.
+
+Alt+Tab releases input and hides the legend. Return to the application and
+press F10 or F8 to resume control. Pairing and sensitivity remain saved.

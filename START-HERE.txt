@@ -1,0 +1,98 @@
+PS5 DESKTOP 0.4.2 — START HERE
+
+BEFORE YOU START
+You need your own PS5, your games, a PlayStation account, a Windows x64 PC,
+and a mouse and keyboard. Connect the PC and PS5 to the same home router.
+Turn on the PS5 for first-time setup. A wired Ethernet connection is recommended.
+This is a portable application. No installer or manual button mapping is needed.
+
+1. DOWNLOAD AND EXTRACT
+Download PS5-Desktop-0.4.2-Windows.zip from your purchase page.
+Right-click the ZIP in Windows File Explorer and choose Extract All.
+Open the extracted PS5-Desktop-0.4.2 folder.
+Run PS5-Desktop.exe. Do not run it from inside the ZIP, and do not move the EXE
+away from its DLL files and folders. Close an older version before starting.
+The separate source ZIP is for developers; it is not needed to run the app.
+
+2. ENABLE REMOTE PLAY ON YOUR PS5
+On your TV, open Settings > System > Remote Play > Enable Remote Play.
+Keep the PS5 switched on and connected to the same home network as your PC.
+If Windows asks about network access, allow the app on your trusted private
+home network so that it can discover the console.
+
+3. PAIR YOUR PLAYSTATION ACCOUNT — FIRST TIME ONLY
+In PS5 Desktop, choose Connect PS5 beside your discovered console.
+Choose Sign in to PlayStation. Use the same PlayStation account as on the PS5.
+Complete sign-in in the browser. Copy the full address of the redirect page
+from the browser address bar and paste it into the app's sign-in field.
+Choose Confirm account. Do not email or publicly share that redirect address.
+
+4. LINK YOUR CONSOLE — FIRST TIME ONLY
+On PS5, open Settings > System > Remote Play > Link Device.
+Enter the current 8-digit code in PS5 Desktop and choose Save my PS5.
+Choose Go to my PS5, then Play beside your saved console.
+Wait for the console picture to appear in the window.
+
+5. CHOOSE A GAME
+Open the standard Games home row on PS5 and press F10 for Menu mode.
+Point at the centre of a visible game tile and left-click once.
+Wait briefly while the selection moves and the app checks the game's artwork.
+Pointer movement alone does not move the console selection.
+Wheel up/down moves left/right. Shift + wheel moves up/down.
+Arrow keys or WASD navigate; Enter or Space confirms; right-click goes back.
+Direct clicking is limited to recognized tiles on the standard PS5 home row.
+Use arrows and Enter in other menus, including the game library and in-game
+menus. Use Fit or Stretch video mode for home clicks; Zoom is unsupported.
+If a tile is not recognized, use the keyboard instead. A second click cancels
+a pending selection. Right-click or Esc also cancels it.
+
+6. PLAY WITH MOUSE AND KEYBOARD
+Press F8 for Game mode. The pointer and control legend are hidden.
+WASD moves the left stick; the mouse controls the right stick/camera.
+Left mouse = R2. Right mouse = L2. Space = Cross. C = Circle.
+R = Square. E = Triangle. Q/F = L1/R1. Shift = L3.
+V or middle mouse = R3. Enter = Options. Tab = touchpad click.
+Press F6 for slower aim or F7 for faster aim. Sensitivity is saved.
+Mouse movement emulates a controller stick; aiming feel depends on the game.
+Press F1 to show the guide when needed, then F1 again to hide it.
+See CONTROLS.txt for the complete button reference.
+
+7. SWITCH MENUS, RELEASE THE MOUSE AND CLOSE
+F10 switches to Menu mode with a visible pointer; F8 returns to Game mode.
+Modes are switched manually. The app does not automatically detect every menu.
+Esc releases input so you can use your PC normally. Alt+Tab also releases input.
+After returning to the app, press F8 or F10 to resume control.
+F9 sends the PS button. F11 toggles full screen. Ctrl+O opens the app menu.
+To close the app, press Esc and use the window's close button.
+
+8. NEXT TIME
+Turn on your PS5, open PS5-Desktop.exe and choose Play beside the saved console.
+Pairing is saved for the same Windows user; you normally do not repeat setup.
+
+QUICK HELP
+No console found: check both devices use the same home network, the PS5 is on,
+Remote Play is enabled, and Windows allows the app on your private network.
+Pairing failed: get a fresh Link Device code and check the PlayStation account.
+Missing DLL: extract the entire Windows ZIP again; do not copy only the EXE.
+Mouse does nothing: click the streaming window and press F8 or F10.
+Wrong action: check the current mode. Enter = Options in Game mode, but confirms
+the highlighted item in Menu mode. Tab = Options in Menu mode.
+In-game pointer/menu: use arrows and Enter where direct home clicks do not apply.
+Delay or unstable picture: try Ethernet and reduce other heavy network traffic.
+
+SUPPORT
+Questions or setup problems? Email sobata1995@gmail.com.
+Response time: within 8 hours.
+Include your app version, Windows version, the exact error and the step where
+it happened. Do not send passwords, sign-in redirects or console pairing codes.
+
+RELEASE SCOPE AND LICENSES
+Version 0.4.2 is an early release. Home-row targeting was demonstrated on one
+PS5; compatibility across all games, consoles and layouts is not guaranteed.
+Internet play outside the home network is not supported by this release guide.
+Unofficial software based on chiaki-ng; not affiliated with or endorsed by Sony.
+Application license: AGPL-3.0. Matching source is supplied separately as
+PS5-Desktop-0.4.2-source.zip. Dependencies retain their respective licenses.
+See LICENSE-AGPL-3.0.txt and the included license folders. Buying this package
+does not restrict the rights granted by its open-source licenses.
+Upstream: https://github.com/chiaki-ng/chiaki-ng
