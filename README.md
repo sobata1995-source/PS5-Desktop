@@ -2,13 +2,16 @@
 
 Stream your own PS5 to your Windows PC on the same home network, with preset mouse and keyboard controls.
 
-**[Get the ready-to-run Windows package — €24.99, one-time purchase](https://payhip.com/b/vzlrX)**
+**Get the ready-to-run Windows package — €24.99, one-time purchase:** [Gumroad](https://sobata.gumroad.com/l/ps5-desktop) · [Payhip](https://payhip.com/b/vzlrX)
 
 PS5 Desktop is an unofficial Windows client based on [chiaki-ng](https://github.com/chiaki-ng/chiaki-ng). Version 0.4.2 is an early release.
 
-## Buy direct from the official store
+## Buy direct from the official stores
 
-For the package supplied by me and direct purchase support, buy from [my official Payhip store](https://payhip.com/b/vzlrX) — **€24.99, one-time purchase**.
+For the package supplied by me and direct purchase support, choose either official store — **€24.99, one-time purchase**:
+
+- [Buy on Gumroad](https://sobata.gumroad.com/l/ps5-desktop)
+- [Buy on Payhip](https://payhip.com/b/vzlrX)
 
 Avoid unverified sellers and download links. I cannot verify third-party copies, guarantee their contents, or refund payments made to other sellers. If you are scammed by a third party, I cannot recover that payment; contact the seller or your payment provider.
 
@@ -25,7 +28,7 @@ This recommendation does not restrict any rights granted by the software's open-
 - Adjustable mouse sensitivity with F6/F7.
 - Portable Windows x64 package with startup instructions and a full control reference.
 
-**This GitHub repository contains documentation and demo links. The application ZIP is delivered through Payhip after purchase. GitHub’s automatic source downloads contain these documentation files only.**
+**This GitHub repository contains documentation and demo links. The application ZIP is delivered through Gumroad or Payhip after purchase. GitHub’s automatic source downloads contain these documentation files only.**
 
 ## Watch the original demo videos
 
