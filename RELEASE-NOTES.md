@@ -6,11 +6,14 @@
 
 The complete portable Windows package is delivered through Payhip after purchase. Extract the entire ZIP and launch `PS5-Desktop.exe` from its folder. Keep the included DLLs and subfolders alongside it; the EXE cannot run by itself.
 
-GitHub's release attachments below contain the demo videos and application source code. The automatic “Source code” downloads refer to this documentation repository. To obtain the actual application source, use **PS5-Desktop-0.4.2-source.zip**. None of the source downloads is the ready-to-run Windows application.
+**The ready-to-run application is supplied through Payhip after purchase.** The attachments below are the two free demo videos. GitHub automatically adds “Source code (zip/tar.gz)” links, but those contain this documentation repository only: no application EXE, DLL runtime or application source archive. Matching application source is delivered to buyers with the paid package under AGPL-3.0.
 
 ## Watch the two original recordings
 
-Both videos are attached below, unchanged:
+Both original videos are attached below, unchanged. You can also watch them online:
+
+- [Watch Demo 1 — PS5 home and game launch](https://youtu.be/ZTVmwuBg1pI)
+- [Watch Demo 2 — PC controls and FC 26 menus](https://youtu.be/q_g6f8tSky4)
 
 1. **IMG_7643.mp4** — approximately 75 seconds showing the PS5 home screen, the PC setup and a game launch.
 2. **IMG_7644.mp4** — approximately 74 seconds showing desktop mouse/keyboard use, game selection and EA Sports FC 26 startup/menus.
@@ -89,4 +92,4 @@ Email **sobata1995@gmail.com**. **Response within 8 hours.** Include your app ve
 
 Unofficial software based on [chiaki-ng](https://github.com/chiaki-ng/chiaki-ng), upstream commit `43728af2e639fecb8a7af1cd68c29820a40de973`. Not affiliated with or endorsed by Sony or Rockstar Games.
 
-The application is distributed under AGPL-3.0; dependencies retain their respective licenses. Matching application source, submodule sources and build instructions are in **PS5-Desktop-0.4.2-source.zip**. Buying the prepared Windows package does not remove the rights granted by its open-source licenses.
+The application is distributed under AGPL-3.0; dependencies retain their respective licenses. Matching application source, submodule sources and build instructions are supplied to buyers in **PS5-Desktop-0.4.2-source.zip** through Payhip. Buying the prepared Windows package does not remove the rights granted by its open-source licenses.

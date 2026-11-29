@@ -15,12 +15,16 @@ PS5 Desktop is an unofficial Windows client based on [chiaki-ng](https://github.
 - Adjustable mouse sensitivity with F6/F7.
 - Portable Windows x64 package with startup instructions and a full control reference.
 
+**This GitHub repository contains documentation and demo links. The application ZIP is delivered through Payhip after purchase. GitHub’s automatic source downloads contain these documentation files only.**
+
 ## Watch the original demo videos
 
 The two original recordings are attached to [Release v0.4.2](https://github.com/sobata1995-source/PS5-Desktop/releases/tag/v0.4.2):
 
 - [Demo 1 — PS5 home navigation and game launch (IMG_7643.mp4)](https://github.com/sobata1995-source/PS5-Desktop/releases/download/v0.4.2/IMG_7643.mp4)
 - [Demo 2 — PC desk controls and EA Sports FC 26 menus (IMG_7644.mp4)](https://github.com/sobata1995-source/PS5-Desktop/releases/download/v0.4.2/IMG_7644.mp4)
+
+[Watch Demo 1 on YouTube](https://youtu.be/ZTVmwuBg1pI) · [Watch Demo 2 on YouTube](https://youtu.be/q_g6f8tSky4)
 
 These are the original, unedited recordings. They demonstrate the recorded setup; they are not GTA VI footage or a measured latency benchmark.
 
@@ -83,7 +87,7 @@ Include the app version, Windows version, exact error and the step where it happ
 
 ## Source and license
 
-Based on chiaki-ng, upstream commit `43728af2e639fecb8a7af1cd68c29820a40de973`. Distributed under AGPL-3.0; dependencies retain their respective licenses. Matching application source is included as `PS5-Desktop-0.4.2-source.zip` with the paid package, alongside license notices. The same source archive is also available from [Release v0.4.2](https://github.com/sobata1995-source/PS5-Desktop/releases/tag/v0.4.2). See its `PS5-DESKTOP-BUILD.txt` for build instructions.
+Based on chiaki-ng, upstream commit `43728af2e639fecb8a7af1cd68c29820a40de973`. Distributed under AGPL-3.0; dependencies retain their respective licenses. Matching application source is included as `PS5-Desktop-0.4.2-source.zip` with the paid package, alongside license notices. See its `PS5-DESKTOP-BUILD.txt` for build instructions.
 
 The price covers the prepared downloadable package. Purchasing it does not remove the rights granted by its open-source licenses.
 
