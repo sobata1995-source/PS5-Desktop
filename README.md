@@ -29,7 +29,7 @@ This recommendation does not restrict any rights granted by the software's open-
 
 ## Watch the original demo videos
 
-The two original recordings are attached to [Release v0.4.2](https://github.com/sobata1995-source/PS5-Desktop/releases/tag/v0.4.2):
+The original recordings are attached to [Release v0.4.2](https://github.com/sobata1995-source/PS5-Desktop/releases/tag/v0.4.2):
 
 - [Demo 1 — PS5 home navigation and game launch (IMG_7643.mp4)](https://github.com/sobata1995-source/PS5-Desktop/releases/download/v0.4.2/IMG_7643.mp4)
 - [Demo 2 — PC desk controls and EA Sports FC 26 menus (IMG_7644.mp4)](https://github.com/sobata1995-source/PS5-Desktop/releases/download/v0.4.2/IMG_7644.mp4)
@@ -102,3 +102,10 @@ Based on chiaki-ng, upstream commit `43728af2e639fecb8a7af1cd68c29820a40de973`. 
 The price covers the prepared downloadable package. Purchasing it does not remove the rights granted by its open-source licenses.
 
 Unofficial software. Not affiliated with or endorsed by Sony.
+
+
+### Demo 3 — Cyberpunk 2077 on the PC screen
+
+[Watch Demo 3 on YouTube](https://youtu.be/K8OpQrj5crk) · [Download the original IMG_7647.mp4](https://github.com/sobata1995-source/PS5-Desktop/releases/download/v0.4.2/IMG_7647.mp4)
+
+An original, unedited 33-second recording of the desk setup with Cyberpunk 2077 visible on the PC screen. This filmed demonstration is not a measured latency benchmark.
