@@ -1,5 +1,15 @@
 # PS5 Desktop 0.4.2 for Windows
 
+## Buy direct from the official store
+
+For the package supplied by me and direct purchase support, buy from [my official Payhip store](https://payhip.com/b/vzlrX) — **€24.99, one-time purchase**.
+
+Avoid unverified sellers and download links. I cannot verify third-party copies, guarantee their contents, or refund payments made to other sellers. If you are scammed by a third party, I cannot recover that payment; contact the seller or your payment provider.
+
+Buying through the official store gives you the package I supply, a purchase receipt and a direct support contact: **sobata1995@gmail.com**. I respond **within 8 hours**. If you are unsure whether an offer is mine, email me before paying.
+
+This recommendation does not restrict any rights granted by the software's open-source licenses.
+
 ## Buy the ready-to-run Windows ZIP — €24.99
 
 **[BUY PS5 DESKTOP — €24.99, ONE-TIME PURCHASE](https://payhip.com/b/vzlrX)**
