@@ -2,19 +2,26 @@
 
 Stream your own PS5 to your Windows PC on the same home network, with preset mouse and keyboard controls.
 
-**[LAUNCH PROMOTION — €4.99 total for the first 100 orders with code FIRST100](https://payhip.com/b/vzlrX?utm_source=github&utm_medium=readme&utm_campaign=first100)**
+## Launch promotion — first 100 purchases per store
 
-Enter **FIRST100** in the Coupon code box at checkout and click **Apply**. The first 100 paid orders using this code pay **€4.99 total, including applicable sales tax/VAT** (save €20). The code automatically stops after 100 uses; the regular price is **€24.99 total**. One-time purchase. No app subscription.
+| Official store | Launch price | How to get it | Separate limit |
+| --- | --- | --- | --- |
+| [Payhip](https://payhip.com/b/vzlrX?utm_source=github&utm_medium=readme&utm_campaign=first100) | **€4.99 total, including applicable sales tax/VAT** | Enter **FIRST100** at checkout and click **Apply** | First 100 paid purchases using the code |
+| [Gumroad](https://sobata.gumroad.com/l/ps5-desktop) | **€4.99 before applicable sales tax/VAT** | **FIRST100** applies automatically while available | First 100 paid purchases using the code |
+
+**100 on Payhip + 100 on Gumroad = up to 200 promotional purchases in total.** Each store has its own counter; each code stops after 100 uses. Gumroad adds local tax at checkout, so its final total varies by location and currency.
+
+After the promotion, regular pricing applies: **Payhip €24.99 total including applicable tax**; **Gumroad €20.83 before applicable tax**. One-time purchase. No app subscription.
 
 PS5 Desktop is an unofficial Windows client based on [chiaki-ng](https://github.com/chiaki-ng/chiaki-ng). Version 0.4.2 is an early release.
 
-## Buy direct from the official Payhip store
+## Buy direct from the official stores
 
-For the package supplied by me and direct purchase support, [buy on Payhip](https://payhip.com/b/vzlrX?utm_source=github&utm_medium=readme&utm_campaign=first100) — **launch offer €4.99 total with FIRST100 for the first 100 qualifying orders; regular price €24.99. Applicable sales tax/VAT included.**
+For the package supplied by me and direct purchase support, use [Payhip](https://payhip.com/b/vzlrX?utm_source=github&utm_medium=readme&utm_campaign=first100) or [Gumroad](https://sobata.gumroad.com/l/ps5-desktop). The prices, tax treatment and separate promotion limits are shown above.
 
 Avoid unverified sellers and download links. I cannot verify third-party copies, guarantee their contents, or refund payments made to other sellers. If you are scammed by a third party, I cannot recover that payment; contact the seller or your payment provider.
 
-Buying through the official store gives you the package I supply, a purchase receipt and a direct support contact: **sobata1995@gmail.com**. I respond **within 8 hours**. If you are unsure whether an offer is mine, email me before paying.
+Buying through either official store gives you the package I supply, a purchase receipt and a direct support contact: **sobata1995@gmail.com**. I respond **within 8 hours**. If you are unsure whether an offer is mine, email me before paying.
 
 This recommendation does not restrict any rights granted by the software's open-source licenses.
 
@@ -27,7 +34,7 @@ This recommendation does not restrict any rights granted by the software's open-
 - Adjustable mouse sensitivity with F6/F7.
 - Portable Windows x64 package with startup instructions and a full control reference.
 
-**This GitHub repository contains documentation and demo links. The application ZIP is delivered through Payhip after purchase. GitHub’s automatic source downloads contain these documentation files only.**
+**This GitHub repository contains documentation and demo links. The application ZIP is delivered through your chosen official store after purchase. GitHub’s automatic source downloads contain these documentation files only.**
 
 ## Watch the original demo videos
 
