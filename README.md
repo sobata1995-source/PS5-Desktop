@@ -2,15 +2,15 @@
 
 Stream your own PS5 to your Windows PC on the same home network, with preset mouse and keyboard controls.
 
-**[Buy PS5 Desktop on Payhip — €24.99 total, including applicable sales tax/VAT](https://payhip.com/b/vzlrX?utm_source=github&utm_medium=readme&utm_campaign=ps5_desktop)**
+**[LAUNCH PROMOTION — €4.99 total for the first 100 orders with code FIRST100](https://payhip.com/b/vzlrX?utm_source=github&utm_medium=readme&utm_campaign=first100)**
 
-One-time purchase. No app subscription. Applicable checkout taxes are included in the €24.99 price.
+Enter **FIRST100** in the Coupon code box at checkout and click **Apply**. The first 100 paid orders using this code pay **€4.99 total, including applicable sales tax/VAT** (save €20). The code automatically stops after 100 uses; the regular price is **€24.99 total**. One-time purchase. No app subscription.
 
 PS5 Desktop is an unofficial Windows client based on [chiaki-ng](https://github.com/chiaki-ng/chiaki-ng). Version 0.4.2 is an early release.
 
 ## Buy direct from the official Payhip store
 
-For the package supplied by me and direct purchase support, [buy on Payhip](https://payhip.com/b/vzlrX?utm_source=github&utm_medium=readme&utm_campaign=ps5_desktop) — **€24.99 total, including applicable sales tax/VAT. One-time purchase.**
+For the package supplied by me and direct purchase support, [buy on Payhip](https://payhip.com/b/vzlrX?utm_source=github&utm_medium=readme&utm_campaign=first100) — **launch offer €4.99 total with FIRST100 for the first 100 qualifying orders; regular price €24.99. Applicable sales tax/VAT included.**
 
 Avoid unverified sellers and download links. I cannot verify third-party copies, guarantee their contents, or refund payments made to other sellers. If you are scammed by a third party, I cannot recover that payment; contact the seller or your payment provider.
 
